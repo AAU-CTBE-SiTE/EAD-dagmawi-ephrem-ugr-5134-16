@@ -17,7 +17,7 @@ Java · Spring Boot · Spring Cloud · Spring AI · Eureka · MySQL · MongoDB �
 
 ## Configuration
 
-Configuration files are maintained in a separate Git repository and retrieved by the Config Server.
+Configuration files are maintained in a separate private Git repository and retrieved by the Config Server.
 Link: https://github.com/dagi1218/microservices-config.git
 
 ## Running the Project
